@@ -1,15 +1,24 @@
 # mini-projects
 
-Small hands-on exercises (1–4 h each) from my electronics and chip-design learning path. Each folder is self-contained, with code, a plot or photo, and a short README.
+Small electronics and signal-analysis exercises, each 1–4 hours.
+Each folder is self-contained: code, results, and a short README.
 
-| ID | Mini-project | Topic | Status |
+## Index
+
+| # | Mini-project | Folder | Result |
 |---|---|---|---|
-| MP-01 | [Ohm's law and voltage-divider calculator](mp01-ohm-divider/) | Python, Ohm's law | done |
-| MP-02 | [RC charging curve with τ marked](mp02-rc-charging/) | NumPy, matplotlib, RC circuits | done |
+| MP-01 | Ohm's law + voltage-divider calculator | [mp01-ohm-divider](mp01-ohm-divider/) | Solves V, I or R from the other two; divider output; handles blank inputs and division by zero |
+| MP-02 | RC charging curve with τ marked | [mp02-rc-charging](mp02-rc-charging/) | τ = 0.470 s; V(τ) = 3.161 V = 63.2 % of V_s |
+| MP-03 | RC low-pass: complex impedance + Bode plot | [mp03-rc-bode](mp03-rc-bode/) | f_c = 1591.5 Hz (formula) vs 1601.1 Hz (numerical −3 dB point), error 0.60 % |
 
-## Setup
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install numpy matplotlib
-```
+## Tools
+
+Python 3 · NumPy · matplotlib
+
+## Run any project
+
+    python -m venv .venv
+    source .venv/bin/activate
+    pip install -r requirements.txt
+    cd mp03-rc-bode        # or any other folder
+    python rc_bode.py
