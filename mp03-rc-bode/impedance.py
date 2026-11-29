@@ -18,10 +18,9 @@ if __name__ == "__main__":
     frequency = 1000
     inductance = 10e-3
     resistance = 1000
-
-z = z_l(inductance, frequency)
-print(f"Z_L = {z:.1f} Ω = {abs(z):.1f} Ω ∠ {np.angle(z, deg=True):.1f}°")
-z = z_c(capacitance, 1000)
-print(f"Z_C = {z:.1f} Ω = {abs(z):.1f} Ω ∠ {np.angle(z, deg=True):.1f}°")
-z = z_r(resistance)
-print(f"Z_R = {z:.1f} Ω = {abs(z):.1f} Ω ∠ {np.angle(z, deg=True):.1f}°")
+    z = z_l(inductance, frequency)
+    print(f"Z_L = {z:.1f} Ω = {abs(z):.1f} Ω ∠ {np.angle(z, deg=True):.1f}°")
+    z = z_c(capacitance, frequency)
+    print(f"Z_C = {z:.1f} Ω = {abs(z):.1f} Ω ∠ {np.angle(z, deg=True):.1f}°")
+    z = z_r(resistance)
+    print(f"Z_R = {z:.1f} Ω = {abs(z):.1f} Ω ∠ {np.angle(z, deg=True):.1f}°")
