@@ -4,7 +4,7 @@ Small hands-on exercises (1–4 h each) from my electronics and chip-design lear
 
 | ID | Mini-project | Topic | Status |
 |---|---|---|---|
-| MP-01 | [Ohm's law and voltage-divider calculator](mp-01-ohm-calculator/) | Python, Ohm's law | done |
+| MP-01 | [Ohm's law and voltage-divider calculator](mp-01-ohm-divider/) | Python, Ohm's law | done |
 | MP-02 | [RC charging curve with τ marked](mp-02-rc-charging/) | NumPy, matplotlib, RC circuits | done |
 
 ## Setup
