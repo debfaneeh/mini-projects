@@ -8,7 +8,7 @@ T = 1 # Recording time in s
 
 N = FS * T # Number of samples
 df = FS/N # Frequency resolution
-t = np.arange(0,T,1/FS)
+t = np.arange(1/(2*FS), T, 1/FS)
 sq_wave = np.where(np.sin(2*np.pi*F0*t) >=0,AMPLITUDE,-AMPLITUDE)
 samples_per_period = int(FS/F0)
 X = np.fft.rfft(sq_wave)
@@ -49,3 +49,4 @@ plt.grid(True)
 plt.savefig("square_wave_spectrum.png", dpi=150)
 plt.show()
 
+print(np.sin(2*np.pi*F0*t[:701:100]))
