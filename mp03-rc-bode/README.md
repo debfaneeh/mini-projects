@@ -7,8 +7,8 @@
     python rc_bode.py
 
 ## Result
-- f_c (formula 1/(2πRC)) = [ ] Hz
-- f_c (numerical, −3 dB) = [ ] Hz → error [ ] %
-- Slope above f_c: [ ] dB/decade; phase 0° → [ ]°
+- f_c (formula 1/(2πRC)) = [1591.5] Hz
+- f_c (numerical, −3 dB) = [1601.1] Hz → error [0.60] %
+- Slope above f_c: [-20] dB/decade; phase 0° → [-90]°
 
 ![Bode plot](rc_bode.png)
