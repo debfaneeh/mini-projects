@@ -48,5 +48,3 @@ plt.xlabel("Frequency (Hz)")
 plt.grid(True)
 plt.savefig("square_wave_spectrum.png", dpi=150)
 plt.show()
-
-print(np.sin(2*np.pi*F0*t[:701:100]))
