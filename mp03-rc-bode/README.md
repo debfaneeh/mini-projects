@@ -1,7 +1,5 @@
 # MP-03 — RC low-pass: impedance calculator + Bode plot
 
-[1 sentence: what the script does.]
-
 **Circuit:** R = 1 kΩ, C = 100 nF, output across C.
 
 ## Run
